@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="Style.css">
+    <title>Student Card Generator</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Card Generator</h1>
+        <p class="subtitle">
+            Create your own digital student card!
+        </p>
+
+        <div class="form-box">
+
+            <label>Full Name</label>
+            <input type="text" id="fullName"
+                   placeholder="Enter your full name">
+
+            <label>School Name</label>
+            <input type="text" id="schoolName"
+                   placeholder="Enter your school name">
+
+            <label>Course of Study</label>
+            <input type="text" id="course"
+                   placeholder="Enter your course">
+
+            <button onclick="generateCard()">
+                Generate My Card
+            </button>
+
+        </div>
+
+        <h2>Your Student Card</h2>
+
+        <div class="student-card" id="studentCard"
+             style="display: none;">
+
+            <div class="card-header">
+                <h3>🎓 STUDENT CARD</h3>
+                <p>Kano • tech4 • Youth</p>
+            </div>
+
+            <div class="card-body">
+
+                <h3 id="cardName"></h3>
+
+                <p id="cardSchool"></p>
+
+                <p id="cardCourse"></p>
+
+                <p id="cardNumber"></p>
+
+                <span class="student-badge">
+                    STUDENT
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
